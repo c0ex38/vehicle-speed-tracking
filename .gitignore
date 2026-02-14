@@ -37,7 +37,6 @@ ENV/
 .vscode/
 
 # Project Specific
-output.mp4
 traffic_report.csv
 # Model files (if downloaded locally)
 *.pt
